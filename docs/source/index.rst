@@ -8,7 +8,6 @@ Instrumentation Orchestration API documentation
    general.rst
    parameter.rst
    command.rst
-   event.rst
    data.rst
    component.rst
    storage.rst
