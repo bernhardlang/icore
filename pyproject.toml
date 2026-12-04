@@ -1,0 +1,49 @@
+[urls]
+#package-url = 'https://github.com/bernhardlang/editable_tree_model.git'
+
+[project]
+name = "phiorc"
+description = 'Orchestration of instrumentation'
+dependencies = [
+]
+
+authors = [
+    {name = "Bernhard Lang", email = "bernhard.lang@unige.ch"},
+]
+maintainers = [
+    {name = "Bernhard Lang", email = "bernhard.lang@unige.ch"},
+]
+
+# nottodo: leave everything below as is!
+
+dynamic = ["version", "urls", "entry-points"]
+readme = "README.rst"
+license = { file="LICENSE" }
+requires-python = ">=3.13"
+
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: English",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Software Development :: User Interfaces",
+]
+
+[build-system]
+requires = [
+    "hatchling>=1.9.0",
+    "hatch-vcs", 
+    "toml",
+]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata.hooks.custom]
+
+[tool.hatch.version]
+source = "vcs"
